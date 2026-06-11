@@ -1,0 +1,20 @@
+[
+  {
+    "Name": "Interurbano",
+    "Price": 1500
+  },
+  {
+    "Name": "Colectivo Urbano",
+    "Price": 900
+  },
+  {
+    "Name": "Metro",
+    "Price": 700
+  },
+  {
+    "Name": "Micro",
+    "Price": 730
+  },
+  { "Name": "Caminata", "Price": 0 }
+]
+
