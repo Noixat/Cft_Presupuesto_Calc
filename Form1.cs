@@ -36,12 +36,6 @@ namespace CFTPresupuestoCalculador
 
                 if (options == null || options.Count == 0)
                 {
-                    options = new List<TransportOption>
-                    {
-                        new TransportOption { Name = "Colectivo", Price = 1000m },
-                        new TransportOption { Name = "Micro", Price = 800m },
-                        new TransportOption { Name = "Auto", Price = 500m }
-                    };
                 }
 
                 transporte.DisplayMember = "Name";
